@@ -1,0 +1,42 @@
+---
+layout: null
+sitemap: false
+---
+
+# Code Parser - Web Edition (Capture Vision v3.x)
+
+> This Layer URL: https://www.dynamsoft.com/code-parser/docs/web/
+
+This documentation covers Dynamsoft Code Parser in Dynamsoft Capture Vision v3.x. It defines the Code Parser APIs for the web (JavaScript) edition.
+
+**Language Edition:**
+- JavaScript user guide: https://www.dynamsoft.com/code-parser/docs/web/programming/javascript/user-guide/index.md
+- JavaScript API reference: https://www.dynamsoft.com/code-parser/docs/web/programming/javascript/api-reference/code-parser-module.md
+
+## LLM Guidance
+
+- To parse a string or bytes that you already have, call `CodeParserModule.loadSpec()` with the code type, create a parser with `CodeParser.createInstance()`, and call `parse()`. All three methods return a promise.
+- For a barcode, pass the `bytes` of the `BarcodeResultItem` to `parse()`.
+- In a CaptureVisionRouter workflow, read `parsedResult` from the `CapturedResult`, or implement `onParsedResultsReceived` in a `CapturedResultReceiver`.
+- `ParsedResultItem` gives the fields through `getFieldValue()` and the full result as `jsonString`.
+- The `CodeSpecifications` parameter of `CodeParserTaskSetting` selects what a workflow parses, such as MRTD_TD3_PASSPORT, AAMVA_DL_ID, SOUTH_AFRICA_DL, AADHAAR, VIN, or GS1_AI: https://www.dynamsoft.com/capture-vision/docs/core/parameters/reference/code-parser-task-settings/
+- The supported code types and their fields are described at https://www.dynamsoft.com/capture-vision/docs/core/code-types/
+
+## Related Layers
+
+**Workflow Layer (CaptureVisionRouter):**
+- Server Editions: https://www.dynamsoft.com/capture-vision/docs/server/llms.txt
+- Web Editions: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
+- Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
+
+**Core Concepts & Parameter Layer:**
+- Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+**Other Code Parser Editions:**
+- Server Editions: https://www.dynamsoft.com/code-parser/docs/server/llms.txt
+- Mobile Editions: https://www.dynamsoft.com/code-parser/docs/mobile/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore or article.url contains '/index-' or article.url contains '/js-1' or article.url contains '/CodeParser' or article.url contains '/InitializeEngine' or article.url contains '/InterfacesEnums' or article.url contains '/LicenseControl' or article.url contains '/enum/' or article.title contains 'Interface Index' or article.url contains '/BasicPersonalInfo' or article.url contains '/ParseResult' %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
