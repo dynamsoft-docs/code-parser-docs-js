@@ -16,7 +16,7 @@ The `CodeParserModule` class is defined in the namespace `Dynamsoft.DCP`.
 | ------------------------------------ | ----------------------------------------------------------- |
 | `static` [getVersion()](#getversion) | Returns the version of the `CodeParser` module.             |
 | `static` [loadSpec()](#loadspec)     | Loads the specification for a certain type of code strings. |
-| `static` [onSpecLoadProgressChanged()](#onspecloadprogresschanged)                        | An event that fires during the loading of specification files. |
+| `static` [onSpecLoadProgressChanged](#onspecloadprogresschanged)                        | An event that fires during the loading of specification files. |
 
 ### getVersion
 
@@ -64,14 +64,14 @@ An event that fires during the loading of specification files.
 **Syntax**
 
 ```typescript
-static onSpecLoadProgressChanged (filePath: string, tag: "starting"| "in progress" | "completed", progress: { loaded: number, total: number }) : void;
+static onSpecLoadProgressChanged: (filePath: string, tag: "starting" | "in progress" | "completed", progress: { loaded: number, total: number }) => void;
 ```
 
 **Parameter**
 
 `filePath` : The path of the specification files.
 
-`tag`(Optional) : Indicates the ongoing status of the file download ("starting", "in progress", "completed").
+`tag` : Indicates the ongoing status of the file download ("starting", "in progress", "completed").
 
 `progress` : An object indicating the progress of the download, with `loaded` and `total` bytes.
 

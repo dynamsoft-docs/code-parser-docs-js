@@ -26,7 +26,7 @@ Initializes a new instance of the `CodeParser` class.
 **Syntax**
 
 ```typescript
-createInstance(): Promise<CodeParser>;
+static createInstance(): Promise<CodeParser>;
 ```
 
 **Parameter**

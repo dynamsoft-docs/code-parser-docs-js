@@ -13,7 +13,7 @@ breadcrumbText: ParsedResult
 The ParsedResult interface provides a structure representing the result object returned by Dynamsoft Code Parser.
 
 ```ts
-interface ParsedResult {
+interface ParsedResult extends Core.CapturedResultBase {
   parsedResultItems: Array<ParsedResultItem>;
   hasItem: (item: ParsedResultItem) => boolean;
   removeItem: (item: ParsedResultItem) => void;
