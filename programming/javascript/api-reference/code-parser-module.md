@@ -21,6 +21,7 @@ This class defines common functionality in the `CodeParser` module.
 | ----------------------------------------------------------------- | ----------------------------------------------------------- |
 | `static` [getVersion()](./code-parser-module-class.md#getversion) | Returns the version of the CodeParser module.               |
 | `static` [loadSpec()](./code-parser-module-class.md#loadspec)     | Loads the specification for a certain type of code strings. |
+| `static` [onSpecLoadProgressChanged](./code-parser-module-class.md#onspecloadprogresschanged) | An event that fires during the loading of specification files. |
 
 ## CodeParser Class
 
@@ -42,5 +43,6 @@ The `CodeParser` class enables users to parse given bytes or a string.
 
 ## Enumerations
 
+* [EnumCodeType](./enum-code-type.md)
 * [EnumMappingStatus]({{ site.dcv_enumerations }}code-parser/mapping-status.html)
 * [EnumValidationStatus]({{ site.dcv_enumerations }}code-parser/validation-status.html)
