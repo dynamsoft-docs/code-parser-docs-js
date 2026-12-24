@@ -26,7 +26,7 @@ dbr_icon: /code-parser/docs/web/assets/img-icon/icon-dbr.svg
 dwt_icon: /code-parser/docs/web/assets/img-icon/icon-dwt.svg
 dnt_icon: /code-parser/docs/web/assets/img-icon/icon-dnt.svg
 
-release_notes: /code-parser/docs/core/release-notes/
+release_notes: /code-parser/docs/web/programming/javascript/release-notes/
 code_types: /code-parser/docs/core/code-types/
 
 useVersionTree: false
