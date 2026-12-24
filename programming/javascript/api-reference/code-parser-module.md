@@ -44,5 +44,5 @@ The `CodeParser` class enables users to parse given bytes or a string.
 ## Enumerations
 
 * [EnumCodeType](./enum-code-type.md)
-* [EnumMappingStatus]({{ site.dcv_enumerations }}code-parser/mapping-status.html)
-* [EnumValidationStatus]({{ site.dcv_enumerations }}code-parser/validation-status.html)
+* [EnumMappingStatus]({{ site.dcp_js_api }}enum-mapping-status.html)
+* [EnumValidationStatus]({{ site.dcp_js_api }}enum-validation-status.html)

@@ -23,5 +23,4 @@ In order to make the code more predictable and readable, the library defines a s
 
 * [EnumErrorCode](./enum/EnumErrorCode.md)
 * [EnumCodeFormat](./enum/EnumCodeFormat.md)
-* [EnumResultInfoType](./enum/EnumResultInfoType.md)
 
