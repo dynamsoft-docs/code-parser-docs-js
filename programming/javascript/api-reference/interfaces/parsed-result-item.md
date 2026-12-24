@@ -117,7 +117,7 @@ await parsedResultItem.getFieldMappingStatus("nationality");
 
 **See Also**
 
-* [EnumMappingStatus](../enum/EnumMappingStatus.md)
+* [EnumMappingStatus](../enum-mapping-status.md)
 
 ## getFieldValidationStatus
 
@@ -143,7 +143,7 @@ await parsedResultItem.getFieldValidationStatus("passportNumber");
 
 **See Also**
 
-* [EnumValidationStatus](../enum/EnumValidationStatus.md)
+* [EnumValidationStatus](../enum-validation-status.md)
 
 ## getAllFieldNames
 
