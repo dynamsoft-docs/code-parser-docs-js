@@ -240,7 +240,7 @@ Tip: When creating a `CodeParser` object within a function which may be called m
 ```javascript
 let helperParser = null;
 
-function foo() {
+async function foo() {
     try {
         const parser = await (helperParser = helperParser || Dynamsoft.DCP.CodeParser.createInstance());
     } catch (ex) {

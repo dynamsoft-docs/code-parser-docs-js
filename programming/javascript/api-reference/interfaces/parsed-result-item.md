@@ -68,7 +68,7 @@ A string which contains the field value.
 **Code Snippet**
 
 ```js
-parser.getFieldValue("passportNumber");
+parsedResultItem.getFieldValue("passportNumber");
 ```
 
 ## getFieldRawValue
@@ -90,7 +90,7 @@ A string which contains the field raw value.
 **Code Snippet**
 
 ```js
-parser.getFieldRawValue("passportNumber");
+parsedResultItem.getFieldRawValue("passportNumber");
 ```
 
 ## getFieldMappingStatus
@@ -112,7 +112,7 @@ A value that indicates whether the mapping succeeded.
 **Code Snippet**
 
 ```js
-await parser.getFieldMappingStatus("nationality");
+await parsedResultItem.getFieldMappingStatus("nationality");
 ```
 
 **See Also**
@@ -138,7 +138,7 @@ A value that indicates whether the validation succeeded.
 **Code Snippet**
 
 ```js
-await parser.getFieldValidationStatus("passportNumber");
+await parsedResultItem.getFieldValidationStatus("passportNumber");
 ```
 
 **See Also**

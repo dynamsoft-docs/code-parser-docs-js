@@ -104,7 +104,7 @@ if(parser.disposed){
 Initializes settings from a given string.
 
 ```typescript
-initSettings: (settings: string) => Promise<void>;
+initSettings: (settings: string) => Promise<Core.ErrorInfo>;
 ```
 
 **Parameters**
@@ -113,7 +113,7 @@ initSettings: (settings: string) => Promise<void>;
 
 **Return value**
 
-A promise that resolves when the operation has completed. It does not provide any value upon resolution.
+A promise that resolves to a `Core.ErrorInfo` object when the operation has completed.
 
 ## resetSettings
 

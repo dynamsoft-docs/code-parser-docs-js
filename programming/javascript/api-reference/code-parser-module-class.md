@@ -38,7 +38,7 @@ console.log(version);
 Loads the specification for a certain type of code strings.
 
 ```typescript
-loadSpec(specificationName: string | Array<string>, specificationPath?: string): Promise<void>;
+static loadSpec(specificationName: string | Array<string>, specificationPath?: string): Promise<Core.ErrorInfo>;
 ```
 
 **Parameters**
