@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Dynamsoft Code Parser JavaScript Edition v2.x API Reference - Main Page
+title: Dynamsoft Code Parser JavaScript Edition API Reference - Main Page
 description: This is the main page of Dynamsoft Code Parser for JavaScript SDK API Reference.
 keywords: CodeParser, api reference, javascript, js
 needAutoGenerateSidebar: true
