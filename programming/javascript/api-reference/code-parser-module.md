@@ -15,7 +15,7 @@ The CodeParser module is defined in the namespace `Dynamsoft.DCP`. It includes t
 
 ## CodeParserModule Class
 
-This class defines common functionality in the `CodeParser` module. At present, there is only one API.
+This class defines common functionality in the `CodeParser` module.
 
 | API Name                                                          | Description                                                 |
 | ----------------------------------------------------------------- | ----------------------------------------------------------- |
@@ -24,7 +24,7 @@ This class defines common functionality in the `CodeParser` module. At present, 
 
 ## CodeParser Class
 
-The `CodeParser` class enable users to parse given bytes or a string.
+The `CodeParser` class enables users to parse given bytes or a string.
 
 | Method                                                       | Description                                                            |
 | ------------------------------------------------------------ | ---------------------------------------------------------------------- |

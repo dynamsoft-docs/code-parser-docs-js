@@ -8,7 +8,7 @@ needAutoGenerateSidebar: true
 
 # CodeParser Class
 
-The `CodeParser` class enable users to parse given bytes or a string to be human-readable.
+The `CodeParser` class enables users to parse given bytes or a string to be human-readable.
 
 | Method                                       | Description                                                            |
 | -------------------------------------------- | ---------------------------------------------------------------------- |
@@ -147,4 +147,4 @@ parse: (source: Uint8Array | string | Array<number>, taskSettingName?: string) =
 
 **Return Value**
 
-Returns an array of [ParsedResultItem](./interfaces/parsed-result-item.md) containing the human-readable results.
+Returns a promise that resolves to a [ParsedResultItem](./interfaces/parsed-result-item.md) containing the human-readable results.

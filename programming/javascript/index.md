@@ -19,13 +19,13 @@ To learn how to use the JavaScript edition of Dynamsoft Code Parser in your webs
 
 ## API Reference
 
-For a overview of the APIs, see:
+For an overview of the APIs, see:
 
 - [API Reference](api-reference/index.md)
 
 ## Release Notes
 
-For a peek of DBR history, check:
+For a peek at DCP history, check:
 
 - [Release Notes](release-notes/index.md)
 

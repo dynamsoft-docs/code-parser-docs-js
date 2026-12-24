@@ -160,7 +160,7 @@ An array of strings, where each string is a field name from the parsed result.
 **Remarks**
 
 * If a field is nested, its name includes all parent field names separated by a dot (`.`). The format follows this pattern: `<parent>[.<child>[.<...>]]`.
-* New added in CaptureVisionBundle version 3.4.2000.
+* Newly added in CaptureVisionBundle version 3.4.2000.
 
 **Code Snippet**
 
