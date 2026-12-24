@@ -11,7 +11,7 @@ breadcrumbText: CodeParser
 
 # CodeParser
 
-A CodeParser takes code data in forms of byte array or plain string as input and returns parsed results. The following code snippet shows its basic usage:
+A CodeParser takes code data in the form of a byte array or plain string as input and returns parsed results. The following code snippet shows its basic usage:
 
 ```js
 let parser = await Dynamsoft.DCP.CodeParser.createInstance();
@@ -119,7 +119,7 @@ parseData(source: number[] | Uint8Array | string): Promise<ParseResult>
 
 **Parameters**
 
-`source`: specifies the code data represented by a numder[], Uint8Array or string.
+`source`: specifies the code data represented by a number[], Uint8Array or string.
 
 **Return Value**
 
@@ -128,7 +128,7 @@ A promise resolving to a `ParseResult` object which contains the parsing result.
 **Code Snippet**
 
 ```js
-await parser.parseData(YOUR-CODE-THAT-NEEDS-PARSING);
+await parser.parseData(YOUR_CODE_THAT_NEEDS_PARSING);
 ```
 
 **See Also**
