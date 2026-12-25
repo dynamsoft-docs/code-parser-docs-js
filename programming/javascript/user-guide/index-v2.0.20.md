@@ -13,7 +13,7 @@ needGenerateH3Content: true
 
 # Dynamsoft Code Parser for Your Website
 
-Dynamsoft Code Parser is designed to parse data strings (usually encrypted in barcodes, machine readable zones, etc.) into human-readable information. The JavaScript edition is based on WebAssembly and offers great speed and accuracy. With its well-designed API, you can equip your web pages with a code parser with just a few lines of code.
+Dynamsoft Code Parser is designed to parse data strings (usually encoded in barcodes, machine readable zones, etc.) into human-readable information. The JavaScript edition is based on WebAssembly and offers great speed and accuracy. With its well-designed API, you can equip your web pages with a code parser with just a few lines of code.
 
 In this guide, you will learn step by step how to integrate the SDK into your website.
 
@@ -163,6 +163,7 @@ Options to download the SDK:
 * yarn
 
     ```cmd
+    yarn add dynamsoft-capture-vision-std@1.0.0 --save
     yarn add dynamsoft-core@3.0.30 --save
     yarn add dynamsoft-license@3.0.20 --save
     yarn add dynamsoft-code-parser@2.0.20 --save
@@ -171,10 +172,13 @@ Options to download the SDK:
 * npm
 
     ```cmd
+    npm install dynamsoft-capture-vision-std@1.0.0 --save
     npm install dynamsoft-core@3.0.30 --save
     npm install dynamsoft-license@3.0.20 --save
     npm install dynamsoft-code-parser@2.0.20 --save
     ```
+
+The code parser also needs the files of `dynamsoft-capture-vision-std` at run time. By default, the SDK loads them from the jsDelivr CDN. To host them yourself, set the path as shown in [Specify the location of the "engine" files](#specify-the-location-of-the-engine-files-optional).
 
 Depending on how you downloaded the SDK and where you put it, you can typically include it like this:
 
@@ -221,6 +225,7 @@ The purpose is to tell the SDK where to find the engine files (\*.worker.js, \*.
 
 ```javascript
 //The following code uses the jsDelivr CDN, feel free to change it to your own location of these files
+Dynamsoft.Core.CoreModule.engineResourcePaths.std = "https://cdn.jsdelivr.net/npm/dynamsoft-capture-vision-std@1.0.0/dist/";
 Dynamsoft.Core.CoreModule.engineResourcePaths.core = "https://cdn.jsdelivr.net/npm/dynamsoft-core@3.0.30/dist/";
 Dynamsoft.Core.CoreModule.engineResourcePaths.license = "https://cdn.jsdelivr.net/npm/dynamsoft-license@3.0.20/dist/";
 Dynamsoft.Core.CoreModule.engineResourcePaths.dcp = "https://cdn.jsdelivr.net/npm/dynamsoft-code-parser@2.0.20/dist/";
