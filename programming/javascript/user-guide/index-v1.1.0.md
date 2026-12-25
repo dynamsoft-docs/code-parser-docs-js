@@ -126,13 +126,13 @@ Options to download the SDK:
 * yarn
 
     ```cmd
-    yarn add dynamsoft-code-parser
+    yarn add dynamsoft-code-parser@1.1.0
     ```
 
 * npm
 
     ```cmd
-    npm install dynamsoft-code-parser --save
+    npm install dynamsoft-code-parser@1.1.0 --save
     ```
 
 Depending on how you downloaded the SDK and where you put it, you can typically include it like this:
