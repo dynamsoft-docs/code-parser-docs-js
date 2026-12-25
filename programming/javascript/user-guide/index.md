@@ -65,6 +65,8 @@ The complete code of the "Hello World" example is shown below:
 
     let parser = null;
     const resultsContainer = document.querySelector("#results");
+    // In practice, the values come from a scanned document. Escape them before they go into the HTML.
+    const escapeHTML = (str) => String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     (async function () {
     Dynamsoft.License.LicenseManager.initLicense(
         "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9"
@@ -83,7 +85,7 @@ The complete code of the "Hello World" example is shown below:
         element.ChildFields[0].forEach((childElement) => {
         resultsContainer.innerHTML +=
             "  " +
-            `${childElement.FieldName}: <strong>${childElement.Value}</strong><br />`;
+            `${childElement.FieldName}: <strong>${escapeHTML(childElement.Value)}</strong><br />`;
         });
     });
     })();
