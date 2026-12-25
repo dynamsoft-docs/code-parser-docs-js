@@ -64,7 +64,7 @@ The complete code of the "Hello World" example is shown below:
 
                 // Decode the driver license with BarcodeReader
                 let results = await reader.decode(
-                    "https://demo.dynamsoft.com/samples/dbr/js/4.use-case/SampleDriversLicense.jpg");
+                    "https://raw.githubusercontent.com/Dynamsoft/barcode-scanner-javascript/main/samples/scenarios/read-a-drivers-license/SampleDriversLicense.jpg");
 
                 let info = "";
                 for (let result of results) {
