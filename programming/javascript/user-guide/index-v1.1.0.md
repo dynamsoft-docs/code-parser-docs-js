@@ -193,7 +193,7 @@ Tip: When creating a CodeParser object within a function which may be called mor
 Dynamsoft.DCP.CodeParser.license = "YOUR-LICENSE-KEY";
 let pParser = null;
 
-function foo() {
+async function foo() {
     try {
         const parser = await (pParser = pParser || Dynamsoft.DCP.CodeParser.createInstance());
     } catch (ex) {
