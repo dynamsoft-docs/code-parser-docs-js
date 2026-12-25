@@ -15,7 +15,7 @@ needGenerateH3Content: true
 
 Dynamsoft Code Parser is designed to parse data strings (usually encrypted in barcodes, machine readable zones, etc.) into human-readable information. The JavaScript edition is based on WebAssembly and offers great speed and accuracy. With its well-designed API, you can equip your web pages with a code parser with just a few lines of code.
 
-In this guide, you will learn step by step on how to integrate the DCP-JS SDK into your website.
+In this guide, you will learn step by step how to integrate the DCP-JS SDK into your website.
 
 <span style="font-size:20px">Table of Contents</span>
 
