@@ -160,7 +160,10 @@ Options to download the SDK:
     npm install dynamsoft-core@3.4.20 --save
     npm install dynamsoft-license@3.4.20 --save
     npm install dynamsoft-code-parser@2.4.22 --save
+    npm install dynamsoft-capture-vision-std@1.4.10 --save
     ```
+
+The code parser also needs the files of `dynamsoft-capture-vision-std` at run time. By default, the SDK looks for them in a folder with the name `dynamsoft-capture-vision-std@1.4.10`, next to the folders of the other packages.
 
 Depending on how you downloaded the SDK and where you put it, you can typically include it like this:
 
@@ -177,6 +180,10 @@ or
 <script src="./node_modules/dynamsoft-core/dist/core.js"></script>
 <script src="./node_modules/dynamsoft-license/dist/license.js"></script>
 <script src="./node_modules/dynamsoft-code-parser/dist/dcp.js"></script>
+<script>
+    // Folders in node_modules have no version in their names, so set the location of the std files.
+    Dynamsoft.Core.CoreModule.engineResourcePaths.std = "./node_modules/dynamsoft-capture-vision-std/dist/";
+</script>
 ```
 
 or
@@ -207,6 +214,7 @@ The purpose is to tell the SDK where to find the engine files (\*.worker.js, \*.
 
 ```javascript
 //The following code uses the jsDelivr CDN, feel free to change it to your own location of these files
+Dynamsoft.Core.CoreModule.engineResourcePaths.std = "https://cdn.jsdelivr.net/npm/dynamsoft-capture-vision-std@1.4.10/dist/";
 Dynamsoft.Core.CoreModule.engineResourcePaths.core = "https://cdn.jsdelivr.net/npm/dynamsoft-core@3.4.20/dist/";
 Dynamsoft.Core.CoreModule.engineResourcePaths.license = "https://cdn.jsdelivr.net/npm/dynamsoft-license@3.4.20/dist/";
 Dynamsoft.Core.CoreModule.engineResourcePaths.dcp = "https://cdn.jsdelivr.net/npm/dynamsoft-code-parser@2.4.22/dist/";
